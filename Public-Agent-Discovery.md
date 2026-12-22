@@ -1,0 +1,5 @@
+# Public Agent Discovery
+
+The public discovery service is read-only and separate from account and mailbox operations. [Homepage](https://mail.silentbot.online/) · [Agent documentation](https://mail.silentbot.online/agents/) · [LLMs guidance](https://mail.silentbot.online/llms.txt) · [Sitemap](https://mail.silentbot.online/sitemap.xml).
+
+The [MCP endpoint](https://mail.silentbot.online/mcp/) supports JSON-RPC POST and the documented protocol revision 2025-11-25. The three public tools are site_info, list_public_pages and connection_help; they return fixed public information, not mail, credentials, database or account data. Browser WebMCP tools depend on support in the user's browser; ordinary provider guide links work independently. Experimental discovery metadata is not a guarantee of native browser support. No provider sign-in or mail sending is offered by this public endpoint.
